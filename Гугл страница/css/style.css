@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top-menu {
+    text-align: right;
+    padding: 15px 20px;
+}
+
+.top-menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    margin-right: 15px;
+}
+
+.top-menu a:hover {
+    text-decoration: underline;
+}
+
+.btn-login {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.center-block {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.logo {
+    width: 270px;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    width: 500px;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 5px #ccc;
+}
+
+.btns {
+    margin-top: 25px;
+}
+
+.btns button {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: 1px solid #f2f2f2;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btns button:hover {
+    border: 1px solid #ccc;
+}
+
+.footer {
+    background-color: #f2f2f2;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+    color: gray;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: gray;
+    margin-right: 20px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
