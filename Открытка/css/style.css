@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1a2a3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.flake {
+    position: absolute;
+    top: -10%;
+    background-color: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: fall linear infinite;
+}
+
+.f1 { left: 8%; width: 8px; height: 8px; animation-duration: 6s; animation-delay: 0s; }
+.f2 { left: 18%; width: 12px; height: 12px; animation-duration: 8s; animation-delay: 2s; }
+.f3 { left: 28%; width: 6px; height: 6px; animation-duration: 5s; animation-delay: 1s; }
+.f4 { left: 40%; width: 10px; height: 10px; animation-duration: 7s; animation-delay: 3s; }
+.f5 { left: 52%; width: 7px; height: 7px; animation-duration: 6s; animation-delay: 0.5s; }
+.f6 { left: 64%; width: 12px; height: 12px; animation-duration: 9s; animation-delay: 2.5s; }
+.f7 { left: 74%; width: 8px; height: 8px; animation-duration: 5.5s; animation-delay: 1.5s; }
+.f8 { left: 84%; width: 10px; height: 10px; animation-duration: 7.5s; animation-delay: 4s; }
+.f9 { left: 92%; width: 6px; height: 6px; animation-duration: 6.5s; animation-delay: 1.2s; }
+.f10 { left: 46%; width: 9px; height: 9px; animation-duration: 8.5s; animation-delay: 3.5s; }
+
+.card {
+    background-color: white;
+    width: 420px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.gift-img {
+    width: 140px;
+    margin-bottom: 15px;
+    animation: shake 2s infinite ease-in-out;
+}
+
+.title {
+    color: #d63031;
+    font-size: 32px;
+    margin: 10px 0;
+    animation: pulse 1.5s infinite alternate;
+}
+
+.subtitle {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.wish {
+    background-color: #ffeaa7;
+    padding: 15px;
+    border-radius: 10px;
+    color: #2d3436;
+    font-size: 16px;
+    line-height: 1.4;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+.card:hover .wish {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fall {
+    0% {
+        top: -10%;
+    }
+    100% {
+        top: 105%;
+    }
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(6deg); }
+    50% { transform: rotate(0deg); }
+    75% { transform: rotate(-6deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.08); }
+}
